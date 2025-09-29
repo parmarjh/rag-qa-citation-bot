@@ -1,0 +1,7 @@
+{
+  "name": "RAG QA Citation Bot",
+  "description": "An intelligent RAG bot that provides answers to questions from a document set and includes precise page and paragraph citations for verification.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
